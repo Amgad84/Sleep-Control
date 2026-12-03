@@ -514,7 +514,7 @@ class ViceCitySleep:
     # ----------------------------- Windows Sleep -----------------------------
     def sleep_now(self):
         if not messagebox.askyesno("Enter Windows Sleep now?",
-                "Your computer will enter Windows Sleep immediately.\\n\\nSave your work before continuing."):
+                "Your computer will enter Windows Sleep immediately.\n\nSave your work before continuing."):
             return
         self._cancel_tick()
         self.running = False
@@ -542,7 +542,7 @@ class ViceCitySleep:
         except Exception as exc:
             self._set_status("SLEEP REQUEST FAILED", RED)
             messagebox.showerror("Sleep request failed",
-                f"Windows could not enter Sleep.\\n\\n{exc}\\n\\nCheck Windows power settings and device sleep support.")
+                f"Windows could not enter Sleep.\n\n{exc}\n\nCheck Windows power settings and device sleep support.")
             self._set_status("READY  •  STANDBY", CYAN)
         self._update_controls()
 
