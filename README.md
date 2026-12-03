@@ -13,7 +13,8 @@ A Windows Sleep timer with a neon Vice City-inspired interface.
 - Closing the window silently cancels the pending countdown.
 
 ## Download
-Download the Windows executable from the repository's **Releases** section when a release build is published.
+- **Releases:** when a version tag such as `v1.0.0` is pushed, GitHub Actions builds the EXE and attaches it to a GitHub Release.
+- **Actions artifacts:** you can also run the workflow manually from the Actions tab and download the generated Windows EXE artifact (retained for 30 days).
 
 ## Run from source
 Requires Windows and Python 3.12+ with Tkinter available.
